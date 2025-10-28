@@ -1,0 +1,2 @@
+# euvene-mahinay
+read quran
